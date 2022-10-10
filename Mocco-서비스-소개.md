@@ -1,7 +1,7 @@
 ## 프로젝트 소개
 <p align="center">
-<img src="https://user-images.githubusercontent.com/44027393/194795730-40c78a91-3f14-4652-bb93-ea612585834a.png" width="400" height="180">
-<img src="https://user-images.githubusercontent.com/44027393/194795740-0ab213f9-558c-411f-8473-b5755ddbfff2.png" width="400" height="180">
+<img src="https://user-images.githubusercontent.com/44027393/194795730-40c78a91-3f14-4652-bb93-ea612585834a.png" width="500" height="200">
+<img src="https://user-images.githubusercontent.com/44027393/194795740-0ab213f9-558c-411f-8473-b5755ddbfff2.png" width="500" height="200">
 </p>
 
 **Mocco**는 스터디원을 구해서 같이 스터디를 진행하고 서로의 결과물을 확인할 수 있는 서비스입니다.
