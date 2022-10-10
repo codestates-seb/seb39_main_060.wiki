@@ -1,3 +1,4 @@
+
 ## 프로젝트 소개
 <p align="center">
 <img src="https://user-images.githubusercontent.com/44027393/194795730-40c78a91-3f14-4652-bb93-ea612585834a.png" width="600" height="250">
@@ -18,7 +19,9 @@
 
 Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 
-## 접속 링크 - https://mocco.kr
+### 접속 링크 
+ https://mocco.kr 
+
 
 ## 구현 기능
 <p align="center">
