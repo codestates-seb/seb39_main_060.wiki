@@ -11,7 +11,7 @@
 
 ## 👉🏻 발표 자료
 
-#### 발표 PPT & 영상
+#### [발표 PPT & 영상](https://github.com/codestates-seb/seb39_main_060/wiki/%EB%B0%9C%ED%91%9C-PPT-&-%EC%98%81%EC%83%81)
 
 ## 📚 개인 기술 발표
 
