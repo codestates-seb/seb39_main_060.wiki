@@ -19,9 +19,9 @@ ex) feat: Table 명세서에 따라 Member Entity 구현
 - BE : 기능별로 MileStone을 사용
     
 ### Label
-- Frontend :
-- Backend :
-- fix :
+- Frontend
+- Backend
+- fix
 - 나머지는 필요한 FE/BE에서 추가함
 
 ### Issue
