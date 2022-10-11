@@ -16,7 +16,7 @@
 #### [Spring security + JWT를 이용한 인증 & 인가 (김도연)](https://github.com/codestates-seb/seb39_main_060/wiki/Spring-security---JWT%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B8%EC%A6%9D-&-%EC%9D%B8%EA%B0%80-(%EB%A1%9C%EA%B7%B8%EC%9D%B8)-(%EC%9E%91%EC%84%B1%EC%9E%90-:-%EA%B9%80%EB%8F%84%EC%97%B0))
 #### [SSE를 이용한 알림 기능 구현 (이충안)](https://github.com/codestates-seb/seb39_main_060/wiki/SSE%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%95%8C%EB%A6%BC-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-(%EC%9E%91%EC%84%B1%EC%9E%90-:-%EC%9D%B4%EC%B6%A9%EC%95%88))
 
-## Convention
+## 👀 Convention
 #### [Git, Issue Convention](https://github.com/codestates-seb/seb39_main_060/wiki/Git,-Issue-Convention)
 
 <br>
