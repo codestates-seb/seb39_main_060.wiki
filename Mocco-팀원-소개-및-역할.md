@@ -9,6 +9,6 @@
 
 ## BackEnd
 | 팀원 | 역할 |
-|---|---|
+|:---:|---|
 | <img src="https://user-images.githubusercontent.com/44027393/194794032-255da6c2-b180-45cb-b1fb-7322f653efae.png" width="100" height="100"> <br> 김도연 | JWT , 스케쥴러 , 스터디 모집글 API 구현 , 인증 & 인가, Interceptor 구현 |
 | <img src="https://user-images.githubusercontent.com/44027393/194793823-07c9eca2-5285-4bcc-bb45-f86a2ba2e8ac.png" width="100" height="100"> <br> 이충안 **(팀장)** | SSE , 예외 처리 , 메일 전송, 이미지 업로드 구현 , 다양한 API 구현 |
