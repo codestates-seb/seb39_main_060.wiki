@@ -30,7 +30,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 
 <br>
 
-<details open>
+<details>
 <summary>회원가입</summary>
 <div markdown="1">
 <ul>
@@ -58,7 +58,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 </div>
 </details>
 
-<details>
+<details open>
 <summary>마이페이지 / Github 연동</summary>
 <div markdown="1">
 <ul>
@@ -71,7 +71,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 </div>
 </details>
 
-<details>
+<details open>
 <summary>스터디 모집 리스트 조회</summary>
 <div markdown="1">
 <ul>
@@ -84,7 +84,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 </div>
 </details>
 
-<details>
+<details open>
 <summary>스터디 상세 페이지</summary>
 <div markdown="1">
 <ul>
@@ -96,7 +96,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 </div>
 </details>
 
-<details>
+<details open>
 <summary>스터디 진행 메인 페이지</summary>
 <div markdown="1">
 <ul>
@@ -109,7 +109,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 </div>
 </details>
 
-<details>
+<details open>
 <summary>스터디 인증 기능</summary>
 <div markdown="1">
 <ul>
@@ -122,7 +122,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 </div>
 </details>
 
-<details>
+<details open>
 <summary>스터디 평가 기능</summary>
 <div markdown="1">
 <ul>
@@ -135,7 +135,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 </div>
 </details>
 
-<details>
+<details open>
 <summary>알람 기능</summary>
 <div markdown="1">
 <ul>
