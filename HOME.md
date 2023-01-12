@@ -30,7 +30,7 @@ Mocco를 통해 성공적인 스터디를 진행할 수 있습니다!
 
 <br>
 
-<details>
+<details open>
 <summary>회원가입</summary>
 <div markdown="1">
 <ul>
